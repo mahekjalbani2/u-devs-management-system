@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>U Devs Management System</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER / NAVBAR ================= -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">U Devs</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#udNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="udNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Developers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-5 fw-bold">U Devs Management System</h1>
+        <p class="lead">Manage developers, projects and tasks efficiently</p>
+        <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#learnMoreModal">
+            Learn More
+        </button>
+    </div>
+</section>
+
+<!-- FEATURES / CARDS SECTION -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <img src="assets/images/developer.png" class="card-img-top p-4" alt="Developer">
+                    <div class="card-body">
+                        <h5 class="card-title">Developer Management</h5>
+                        <p class="card-text">Manage developer profiles and skills.</p>
+                        <button class="btn btn-primary">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <img src="assets/images/project.png" class="card-img-top p-4" alt="Project">
+                    <div class="card-body">
+                        <h5 class="card-title">Project Tracking</h5>
+                        <p class="card-text">Track project progress and status.</p>
+                        <button class="btn btn-success">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <img src="assets/images/task.png" class="card-img-top p-4" alt="Task">
+                    <div class="card-body">
+                        <h5 class="card-title">Task Assignment</h5>
+                        <p class="card-text">Assign and monitor tasks easily.</p>
+                        <button class="btn btn-warning text-white">View</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FORM SECTION -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form onsubmit="return submitForm()">
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" id="message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center py-3">
+    © 2026 U Devs Management System
+</footer>
+
+<!-- ================= MODAL ================= -->
+<div class="modal fade" id="learnMoreModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">About U Devs</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                U Devs Management System helps teams manage developers, projects and tasks efficiently.
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Simple JavaScript -->
+<script>
+function submitForm() {
+    alert("Form submitted successfully!");
+    return false;
+}
+</script>
+
+</body>
+</html>
